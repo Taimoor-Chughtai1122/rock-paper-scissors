@@ -4,8 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <script src="rockPaperScissors.js"></script>
+
+    <div class="game-container">
+        <h1>Rock Paper Scissors</h1>
+        <p>A Classic Game of Choices</p>
+        
+        <button id="rock">Rock</button>
+        <button id="paper">Paper</button>
+        <button id="scissors">Scissors</button>
+
+        <div class="scoreboard">
+            <div class="your-score">
+                <h2>You</h2>
+                <span id="human-score">0</span>
+            </div>
+            <div class="comp-score">
+                <h2>Computer</h2>
+                <span id="computer-score">0</span>
+            </div>
+        </div>
+
+        <div id="results">Results</div>
+    </div>
+
+
+    <script src="rockPaperScissors.js" defer></script>
 </body>
 </html>
