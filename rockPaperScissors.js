@@ -32,7 +32,6 @@ function playRound(humanChoice, computerChoice) {
     ) {
         humanScore++;
         roundResult = `You win! ${humanChoice} beats ${computerChoice}.`;
-        
     } else {
         computerScore++;
         roundResult = `You lose! ${computerChoice} beats ${humanChoice}.`;
@@ -46,9 +45,11 @@ function playRound(humanChoice, computerChoice) {
 
     if (humanScore === 5) {
         winnerMessage = "Congratulations! You won the game!";
+        results.style.color = "green";
         endGame();
     } else if (computerScore === 5) {
         winnerMessage = "Game over! The computer won!";
+        results.style.color = "red";
         endGame();
     }
 
@@ -62,7 +63,7 @@ function playRound(humanChoice, computerChoice) {
     
     function endGame() {
         gameOver = true;
-    
+        
         rockBtn.disabled = true;
         paperBtn.disabled = true;
         scissorsBtn.disabled = true;

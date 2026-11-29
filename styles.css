@@ -92,16 +92,16 @@ button:disabled {
 
 #results {
     color: #d1d5db;
-    line-height: 1.6;
+    line-height: 1.5;
     display: flex;
     justify-content: center;
     align-items: center;
     margin-top: 20px;
-    padding: 10px 25px;
     background-color: #111;
     border-radius: 15px;
     min-height: 100px;
     white-space: pre-line;
+    font-size: 1.1rem;
 }
 
 @media (max-width: 600px) {
